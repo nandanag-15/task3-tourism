@@ -1,0 +1,14 @@
+.district-info{
+    text-align: justify;
+    width: 90%;
+    margin: auto;
+}
+.carousel-item img{
+    width:100%;
+    height:600px;
+    object-fit:cover;
+}
+.card-img-top {
+    height: 250px;
+    width: 100%;
+}
